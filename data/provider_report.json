@@ -1,0 +1,23 @@
+{
+  "report_date": "2026-12-07",
+  "payments": [
+    {
+      "provider_reference": "prov_ref_sample_matched_usd",
+      "amount": 10000,
+      "currency": "USD",
+      "status": "SUCCEEDED"
+    },
+    {
+      "provider_reference": "prov_ref_sample_mismatch_usd",
+      "amount": 9500,
+      "currency": "USD",
+      "status": "SUCCEEDED"
+    },
+    {
+      "provider_reference": "prov_ref_sample_missing_in_system_ngn",
+      "amount": 50000,
+      "currency": "NGN",
+      "status": "SUCCEEDED"
+    }
+  ]
+}
